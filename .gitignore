@@ -1,0 +1,12 @@
+# Terraform state & local files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+.terraform.lock.hcl
+
+# OS & editor files
+.DS_Store
+*.swp
+*~

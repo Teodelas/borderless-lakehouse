@@ -1,0 +1,11 @@
+project_id                   = "my-gcp-project-id"
+region                       = "us-east4"
+snowflake_account_identifier = "MYORG-MYACCOUNT"
+
+# Optional overrides
+vpc_name         = "vpc-egress"
+subnet_cidr      = "10.10.0.0/24"
+ilb_ip           = "10.10.0.10"
+machine_type     = "e2-small"
+mig_min_replicas = 2
+mig_max_replicas = 4
