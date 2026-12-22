@@ -1,0 +1,10 @@
+project_id                   = "my-gcp-project-id"
+region                       = "us-east4"
+snowflake_account_identifier = "MYORG-MYACCOUNT"
+
+# Optional overrides
+vpc_name               = "vpc-egress-neg"
+subnet_cidr            = "10.20.0.0/24"
+proxy_only_subnet_cidr = "10.20.1.0/24"
+ilb_ip                 = "10.20.0.10"
+nat_ip_count           = 1 # Set to 2-4 for production HA
